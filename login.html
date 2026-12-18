@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Log in to Bean & Brew Coffee Shop.">
+  <title>Log in · Bean &amp; Brew Coffee Shop</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="auth.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Bean and Brew home">
+      <span class="brand-mark" aria-hidden="true">☕</span>
+      <span>Bean &amp; Brew</span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="index.html#menu">Menu</a>
+      <a href="index.html#about">About</a>
+      <a href="index.html#visit">Visit us</a>
+      <a class="nav-signup" href="signup.html">Sign up</a>
+    </nav>
+  </header>
+
+  <main class="auth-page">
+    <section class="auth-card" aria-labelledby="login-title">
+      <p class="eyebrow">Welcome back</p>
+      <h1 id="login-title">Log in</h1>
+      <p class="auth-intro">Log in to Bean &amp; Brew to see your demo account on this device.</p>
+
+      <form id="login-form" novalidate>
+        <label for="login-email">Email address</label>
+        <input id="login-email" name="email" type="email" autocomplete="email" required placeholder="you@example.com">
+
+        <label for="login-password">Password</label>
+        <input id="login-password" name="password" type="password" autocomplete="current-password" required minlength="8" placeholder="At least 8 characters">
+
+        <p id="login-message" class="form-message" aria-live="polite"></p>
+        <button class="button button-primary auth-submit" type="submit">Log in</button>
+      </form>
+
+      <p class="auth-switch">New to Bean &amp; Brew? <a href="signup.html">Create an account</a></p>
+      <p class="demo-note">
+        Demo only: this page does not create a real account on a server.
+        Please do not use a real password. Your password is not stored.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> Bean &amp; Brew Coffee Shop. All rights reserved.</p>
+  </footer>
+</body>
+</html>

@@ -23,3 +23,27 @@ function updateOpenStatus() {
 
 updateOpenStatus();
 setInterval(updateOpenStatus, 60_000);
+
+const navActions = document.querySelector("#nav-actions");
+try {
+  const demoUser = JSON.parse(localStorage.getItem("beanBrewDemoUser"));
+  const signedIn = localStorage.getItem("beanBrewDemoSession") === "signed-in";
+  if (navActions && signedIn && demoUser?.name) {
+    const greeting = document.createElement("span");
+    greeting.className = "nav-user";
+    greeting.textContent = `Hi, ${demoUser.name.split(" ")[0]}`;
+
+    const logout = document.createElement("button");
+    logout.className = "nav-logout";
+    logout.type = "button";
+    logout.textContent = "Log out";
+    logout.addEventListener("click", () => {
+      localStorage.removeItem("beanBrewDemoSession");
+      window.location.reload();
+    });
+
+    navActions.replaceChildren(greeting, logout);
+  }
+} catch {
+  // The shop still works if browser storage is unavailable.
+}

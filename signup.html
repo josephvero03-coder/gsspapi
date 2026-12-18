@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Create a Bean & Brew Coffee Shop account.">
+  <title>Sign up · Bean &amp; Brew Coffee Shop</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="auth.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Bean and Brew home">
+      <span class="brand-mark" aria-hidden="true">☕</span>
+      <span>Bean &amp; Brew</span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="index.html#menu">Menu</a>
+      <a href="index.html#about">About</a>
+      <a href="index.html#visit">Visit us</a>
+      <a href="login.html">Log in</a>
+    </nav>
+  </header>
+
+  <main class="auth-page">
+    <section class="auth-card" aria-labelledby="signup-title">
+      <p class="eyebrow">Join Bean &amp; Brew</p>
+      <h1 id="signup-title">Sign up</h1>
+      <p class="auth-intro">Create a demo account on this device to try the shop experience.</p>
+
+      <form id="signup-form" novalidate>
+        <label for="signup-name">Full name</label>
+        <input id="signup-name" name="name" type="text" autocomplete="name" required placeholder="Your name">
+
+        <label for="signup-email">Email address</label>
+        <input id="signup-email" name="email" type="email" autocomplete="email" required placeholder="you@example.com">
+
+        <label for="signup-password">Password</label>
+        <input id="signup-password" name="password" type="password" autocomplete="new-password" required minlength="8" placeholder="At least 8 characters">
+
+        <label for="signup-confirm-password">Confirm password</label>
+        <input id="signup-confirm-password" name="confirmPassword" type="password" autocomplete="new-password" required minlength="8" placeholder="Enter it again">
+
+        <p id="signup-message" class="form-message" aria-live="polite"></p>
+        <button class="button button-primary auth-submit" type="submit">Create account</button>
+      </form>
+
+      <p class="auth-switch">Already have an account? <a href="login.html">Log in</a></p>
+      <p class="demo-note">
+        Demo only: this page does not create a real account on a server.
+        Please do not use a real password. Only your name and email are saved
+        in this browser; your password is not stored.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> Bean &amp; Brew Coffee Shop. All rights reserved.</p>
+  </footer>
+</body>
+</html>

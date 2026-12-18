@@ -273,3 +273,96 @@ footer p { margin: 0; }
   .steam { animation: none; }
   .button, .menu-item { transition: none; }
 }
+
+/* Login and sign-up */
+.nav-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: clamp(0.8rem, 3vw, 1.4rem);
+}
+
+.nav-signup {
+  padding: 0.45rem 0.9rem;
+  color: white;
+  background: var(--coffee);
+  border-radius: 999px;
+}
+
+.nav-signup:hover { color: white; background: var(--coffee-dark); }
+
+.nav-user { color: var(--coffee); font-weight: 750; }
+
+.nav-logout {
+  padding: 0.45rem 0.9rem;
+  color: var(--coffee);
+  background: transparent;
+  border: 2px solid var(--coffee);
+  border-radius: 999px;
+  font: inherit;
+  font-weight: 750;
+  cursor: pointer;
+}
+
+.nav-logout:hover { background: white; }
+
+.auth-page {
+  display: grid;
+  place-items: center;
+  min-height: calc(100vh - 12rem);
+  padding: clamp(2rem, 7vw, 5rem) 1rem;
+  background:
+    radial-gradient(circle at 85% 10%, rgba(201, 138, 75, 0.28), transparent 28rem),
+    linear-gradient(135deg, #fff8ef 0%, #f6e7d4 100%);
+}
+
+.auth-card {
+  width: min(100%, 30rem);
+  padding: clamp(1.6rem, 5vw, 2.6rem);
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 1.6rem;
+  box-shadow: var(--shadow);
+}
+
+.auth-card h1 { font-size: clamp(2.4rem, 8vw, 3.6rem); }
+.auth-intro { margin: 1rem 0 1.6rem; color: var(--muted); }
+
+.auth-card form { display: grid; gap: 0.55rem; }
+.auth-card label { margin-top: 0.55rem; font-weight: 750; }
+
+.auth-card input {
+  width: 100%;
+  min-height: 3rem;
+  padding: 0.75rem 0.9rem;
+  color: var(--text);
+  background: white;
+  border: 1px solid #d8c7b8;
+  border-radius: 0.8rem;
+  font: inherit;
+}
+
+.auth-card input:focus {
+  border-color: var(--caramel-dark);
+  outline: 3px solid rgba(201, 138, 75, 0.25);
+}
+
+.form-message { min-height: 1.6rem; margin: 0.4rem 0 0; color: #a33b32; font-weight: 650; }
+.form-message.success { color: #39704a; }
+.auth-submit { width: 100%; margin-top: 0.4rem; cursor: pointer; font: inherit; }
+.auth-switch { margin: 1.4rem 0 0; text-align: center; }
+.auth-switch a { color: var(--caramel-dark); font-weight: 800; }
+
+.demo-note {
+  margin: 1.2rem 0 0;
+  padding: 0.9rem 1rem;
+  color: var(--muted);
+  background: var(--cream);
+  border: 1px solid var(--line);
+  border-radius: 0.9rem;
+  font-size: 0.92rem;
+}
+
+@media (max-width: 560px) {
+  nav { flex-wrap: wrap; }
+  .nav-actions { margin-left: auto; }
+}
